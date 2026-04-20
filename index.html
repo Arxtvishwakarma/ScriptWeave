@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScriptWeave - Weave Your Code</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ScriptWeave</h1>
+        <p>Weave HTML, CSS, and JS into magic!</p>
+    </header>
+    <main>
+        <div class="container">
+            <div class="editors">
+                <div class="editor">
+                    <h2>HTML</h2>
+                    <textarea id="htmlInput" placeholder="Enter your HTML here..."><h1>Hello, ScriptWeave!</h1><p>This is a live preview.</p></textarea>
+                </div>
+                <div class="editor">
+                    <h2>CSS</h2>
+                    <textarea id="cssInput" placeholder="Enter your CSS here...">body { background-color: #f0f0f0; color: #333; font-family: Arial; }</textarea>
+                </div>
+                <div class="editor">
+                    <h2>JavaScript</h2>
+                    <textarea id="jsInput" placeholder="Enter your JS here...">console.log('ScriptWeave loaded!');</textarea>
+                </div>
+            </div>
+            <div class="preview">
+                <h2>Preview</h2>
+                <iframe id="output"></iframe>
+            </div>
+        </div>
+        <button id="resetBtn">Reset All</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
